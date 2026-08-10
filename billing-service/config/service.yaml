@@ -1,0 +1,10 @@
+service: billing-service
+region: eu-west-1
+rate_limit:
+  max_requests_per_min: 600
+  burst_allowance: 50
+timeouts:
+  connect_ms: 2000
+  read_ms: 5000
+logging:
+  level: warn
